@@ -1,0 +1,23 @@
+# Ignore large model weights files
+*.gguf
+*.bin
+*.pt
+*.onnx
+
+# Ignore data/CSV files (including matches dataset if copied later)
+*.csv
+*.xlsx
+*.json
+
+# Exceptions for project files if any (e.g. package.json)
+!package.json
+
+# Ignore temporary/development caches
+.vscode/
+.idea/
+.DS_Store
+__pycache__/
+*.log
+node_modules/
+dist/
+build/
